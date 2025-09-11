@@ -1,9 +1,12 @@
 // ==UserScript==
 // @name         Taobao Auto Buyer (v2.1 - Refresh Window)
+// @name:zh-CN   淘宝自动抢购脚本 (v2.1 - 刷新窗口版)
 // @namespace    http://tampermonkey.net/
 // @version      2.1
-// @description  Adds a 5-second aggressive refresh-and-check window for the cart page to maximize success.
+// @description  Automated Taobao flash buying script with scheduled purchasing, price range targeting, aggressive refresh window, automated checkout and order submission. Features dry run mode for safe testing.
+// @description:zh-CN  淘宝自动抢购脚本，支持定时购买、价格区间筛选、激进刷新窗口、自动结算和订单提交。包含安全测试模式，专为秒杀活动优化。
 // @author       dexhunter
+// @license      MIT
 // @match        *://cart.taobao.com/cart.htm*
 // @match        *://buy.taobao.com/auction/order/confirm_order.htm*
 // @grant        none
